@@ -20,8 +20,8 @@
     "assets/voxerase-banner.svg"
   ],
   "bin": {
-    "ai-audio-header-inspector": "./inspect-audio-headers.mjs",
-    "inspect-audio-headers": "./inspect-audio-headers.mjs"
+    "ai-audio-header-inspector": "inspect-audio-headers.mjs",
+    "inspect-audio-headers": "inspect-audio-headers.mjs"
   },
   "scripts": {
     "inspect": "node ./inspect-audio-headers.mjs"
