@@ -1,0 +1,33 @@
+{
+  "name": "ai-audio-header-inspector",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to inspect MP3, WAV, FLAC, and MP4/M4A files for C2PA JUMBF provenance boxes, Lavf/LAME encoder strings, CBR/VBR framing, and native sample-rate shelves.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://voxerase.com/tools/c2pa-metadata-inspector/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/VoxErase/ai-audio-header-inspector.git"
+  },
+  "bin": {
+    "inspect-audio-headers": "./inspect-audio-headers.mjs"
+  },
+  "scripts": {
+    "inspect": "node ./inspect-audio-headers.mjs"
+  },
+  "keywords": [
+    "ai-audio",
+    "c2pa",
+    "audio-forensics",
+    "suno",
+    "elevenlabs",
+    "lufs",
+    "acx-audiobook",
+    "mp4",
+    "jumbf",
+    "audio-metadata"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
